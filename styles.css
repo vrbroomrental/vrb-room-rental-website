@@ -332,7 +332,8 @@ details[open] .pm::after{transform:scaleY(0);}
 .bar .btn--icon{flex:0 0 52px;padding:0;}
 @media (max-width:760px){
   .bar{display:flex;}
-  body{padding-bottom:4.6rem;}
+  /* room for the bar, only on pages that have one */
+  body:has(> .bar){padding-bottom:4.6rem;}
 }
 
 /* ═══════════════ UTIL ═══════════════ */
