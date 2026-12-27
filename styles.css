@@ -141,19 +141,24 @@ main [id]{scroll-margin-top:5.5rem;}
 }
 .hero h1 em::before,.hero h1 em::after{content:"";width:1.4em;height:1px;background:var(--gold);}
 .hero__sub{margin:clamp(1.4rem,2.4vw,2rem) 0 .55rem;color:var(--ink-2);font-size:clamp(1rem,1.35vw,1.12rem);}
+.hero__price{margin:0 0 .45rem;color:var(--ink-2);font-size:clamp(1.15rem,1.6vw,1.3rem);line-height:1.4;}
+.hero__price strong{color:var(--ink);font-weight:600;white-space:nowrap;}
 .hero__rating{margin-bottom:clamp(1.4rem,2.4vw,2rem);font-size:.88rem;color:var(--ink-2);}
 .hero__rating a{color:inherit;text-underline-offset:3px;}
 .hero__rating a:hover{color:var(--ink);}
-.hero__sub strong{color:var(--ink);font-weight:600;white-space:nowrap;}
 .hero .btns{justify-content:center;}
+.hero__note{margin:.8rem 0 0;font-size:.82rem;line-height:1.5;color:var(--mute);}
 .hero__media img{width:100%;height:clamp(420px,44vw,570px);object-fit:cover;object-position:center 72%;border-radius:2px;}
 @media (max-width:760px){
   .hero__in{grid-template-columns:1fr;gap:1.6rem;padding-block:0 2.25rem;}
   .hero__media{order:-1;margin-inline:calc(-1 * var(--gut));}
-  .hero__media img{height:clamp(200px,60vw,340px);border-radius:0;}
+  .hero__media img{height:clamp(180px,54vw,340px);border-radius:0;}
   .hero h1{font-size:clamp(2rem,10.5vw,3.5rem);}
-  .hero .btn{padding-inline:clamp(.5rem,3vw,.85rem);}
+  .hero__sub{margin-top:1rem;}
+  .hero__rating{margin-bottom:1rem;}
 }
+/* both hero buttons stay on one row, phones and tablets alike */
+@media (max-width:900px){.hero .btn{padding-inline:clamp(.5rem,3vw,.85rem);}}
 
 /* Rates and terms */
 .movein{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;
@@ -177,6 +182,9 @@ main [id]{scroll-margin-top:5.5rem;}
 .building{display:grid;grid-template-columns: .85fr 1.15fr;gap:clamp(2rem,6vw,5rem);align-items:center;}
 .building p{color:var(--ink-2);margin:.85rem 0;}
 .building a{text-underline-offset:.25em;}
+.proof{margin:1.2rem 0 1.4rem;padding-left:1rem;border-left:2px solid var(--gold);}
+.proof blockquote{margin:0;font-family:var(--serif);font-size:1.08rem;line-height:1.55;color:var(--ink);}
+.proof figcaption{margin-top:.35rem;font-size:.85rem;color:var(--mute);}
 .floors{margin:1.5rem 0;border-top:1px solid var(--line);}
 .floors div{display:grid;grid-template-columns:8rem 1fr;gap:1rem;padding-block:1rem;border-bottom:1px solid var(--line);}
 .floors dt{font-weight:600;}

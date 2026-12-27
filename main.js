@@ -78,8 +78,21 @@ var saved = readConsent();
 if (saved) applyConsent(saved);
 
 if (cookie) {
+  var chosen = !!saved;
   var closeNotice = function () { cookie.classList.remove('show'); };
-  if (!saved) setTimeout(function () { cookie.classList.add('show'); }, 600);
+  /* On the home page of a small phone the notice would land on the price and the
+     buttons, so there it waits until they have scrolled clear of it. Nothing
+     that sets a cookie runs before a choice, so waiting is safe. */
+  if (!chosen) setTimeout(function () {
+    var heroTxt = document.querySelector('.hero__txt');
+    var tryShow = function () {
+      if (heroTxt && heroTxt.getBoundingClientRect().bottom > window.innerHeight - cookie.offsetHeight) return;
+      window.removeEventListener('scroll', tryShow);
+      if (!chosen) cookie.classList.add('show');
+    };
+    window.addEventListener('scroll', tryShow, { passive: true });
+    tryShow();
+  }, 600);
 
   // delegated on document so the map placeholder's button works too
   document.addEventListener('click', function (e) {
@@ -92,6 +105,7 @@ if (cookie) {
     var choice = act === 'all'
       ? { analytics: true, maps: true }
       : { analytics: false, maps: false };
+    chosen = true;
     writeConsent(choice);
     applyConsent(choice);
     closeNotice();

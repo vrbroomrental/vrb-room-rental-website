@@ -167,7 +167,7 @@
 }
 </script>
 <link rel="canonical" href="https://vrbroomrental.com/">
-<link rel="stylesheet" href="styles.css?v=fbfb178e">
+<link rel="stylesheet" href="styles.css?v=42cba868">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -175,7 +175,7 @@
 <header class="hdr">
   <div class="hdr__in">
     <a href="/" class="brand" aria-label="VRB Room Rental — home">
-      <img src="images/logo-lockup.png" alt="VRB Room Rental" width="303" height="440">
+      <img src="images/logo-web.png" alt="VRB Room Rental" width="182" height="264">
       <span class="tm" aria-hidden="true">&trade;</span>
     </a>
     <nav class="nav" id="nav" aria-label="Primary">
@@ -201,15 +201,21 @@
     <div class="hero__in">
       <div class="hero__txt">
         <h1>Quality Rooms <em>at</em> the Best Price</h1>
-        <p class="hero__sub">Private rooms in Paco, Manila<br>From <strong>₱5,000 a month</strong></p>
+        <p class="hero__sub">Private rooms in Paco, Manila,<br>within walking distance of PCU and PGH</p>
+        <p class="hero__price">From <strong>₱5,000 a month</strong></p>
         <p class="hero__rating"><a href="#reviews">Rated 4.6 on Google (17 reviews)</a></p>
         <div class="btns">
           <a class="btn btn--fill" href="https://m.me/vrbroomrentalnakpil" target="_blank" rel="noopener">Check availability</a>
           <a class="btn btn--line" href="#rates">Rates &amp; Terms</a>
         </div>
+        <p class="hero__note">Opens Messenger. No booking fees or agents.</p>
       </div>
       <div class="hero__media">
-        <img src="images/hero.jpg" alt="A room at VRB Room Rental in the evening, lit by a bedside lamp" width="1125" height="1500" fetchpriority="high">
+        <picture>
+          <source media="(max-width:760px)" type="image/webp" srcset="images/hero-phone-780.webp 780w, images/hero-phone.webp 1125w" sizes="100vw" width="1125" height="720">
+          <source type="image/webp" srcset="images/hero.webp">
+          <img src="images/hero.jpg" alt="A room at VRB Room Rental in the evening, lit by a bedside lamp" width="1125" height="1500" fetchpriority="high">
+        </picture>
       </div>
     </div>
   </section>
@@ -263,7 +269,7 @@
     </figure>
     <div>
       <h2 class="h2">The Building</h2>
-      <p>Jeepneys pass the building on Julio Nakpil Street. PCU, PGH and Pedro Gil are within walking distance.</p>
+      <p>We&rsquo;re a family-run building on Julio Nakpil Street. Jeepneys pass the entrance. PCU, PGH and Pedro Gil are within walking distance.</p>
       <dl class="floors">
         <div><dt>Ground floor</dt><dd>Entrance (look for the two machete statues) and free covered motorcycle parking.</dd></div>
         <div><dt>2nd &amp; 3rd floors</dt><dd>Private rooms and one shared bathroom per floor.</dd></div>
@@ -271,6 +277,11 @@
       </dl>
       <h3 id="included">Amenities</h3>
       <p>Each room has its own key, window and electric meter. The building has controlled entry and CCTV in common areas.</p>
+      <!-- one line from a review, next to the claim it backs; the full review is in #reviews -->
+      <figure class="proof">
+        <blockquote>&ldquo;Each tenant has their own key to the main door, so it feels safe and secure&hellip;&rdquo;</blockquote>
+        <figcaption>Divina Gracia Dichoso, <a href="#reviews">Google review, June 2025</a></figcaption>
+      </figure>
       <a href="/contact">Directions and contact details</a>
     </div>
   </section>
@@ -349,7 +360,7 @@
       </div>
 
       <div class="rev__foot">
-        <a class="btn btn--dark" href="https://links.vrbroomrental.com/nakpil" target="_blank" rel="noopener">Read all reviews</a>
+        <a class="btn btn--dark" href="https://links.vrbroomrental.com/nakpil" target="_blank" rel="noopener">Read all reviews on Google</a>
       </div>
     </div>
   </section>
@@ -411,7 +422,7 @@
   <div class="wrap">
     <div class="ft__top">
       <a href="/" class="ft__brand" aria-label="VRB Room Rental — home">
-        <img src="images/logo-lockup.png" alt="VRB Room Rental" width="303" height="440">
+        <img src="images/logo-web.png" alt="VRB Room Rental" width="182" height="264">
         <span class="tm" aria-hidden="true">&trade;</span>
       </a>
       <nav aria-label="Footer">
@@ -463,6 +474,6 @@
   </a>
 </div>
 
-<script src="main.js?v=429fcef9"></script>
+<script src="main.js?v=1b301ad4"></script>
 </body>
 </html>
